@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:id="@+id/header_layout"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:background="@android:color/holo_purple"
+        tools:layout_editor_absoluteX="-1dp"
+        tools:layout_editor_absoluteY="-1dp"
+        tools:ignore="MissingConstraints">
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Assignment 1"
+            android:textSize="36sp"
+            android:textColor="@android:color/black"/>
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="match_parent"
+            android:id="@+id/about_button"
+            android:src="@drawable/baseline_info_24"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/input_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/header_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.1">
+        <EditText
+            android:id="@+id/hours_Worked_Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Number of hours worked"
+            android:inputType="numberDecimal"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/hourly_Rate_Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hourly rate ($)"
+            android:inputType="numberDecimal"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/tax_Rate_Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tax rate (%)"
+            android:inputType="numberDecimal"
+            android:padding="8dp" />
+        <Button
+            android:id="@+id/calculate_Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculate"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp" />
+        <TextView
+            android:id="@+id/pay_Output"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pay: "
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal" />
+        <TextView
+            android:id="@+id/overtime_Pay_Output"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Overtime Pay: "
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center_horizontal" />
+        <TextView
+            android:id="@+id/total_Pay_Output"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Pay: "
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center_horizontal" />
+        <TextView
+            android:id="@+id/tax_Output"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tax: "
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center_horizontal" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
